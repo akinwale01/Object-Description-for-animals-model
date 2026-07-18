@@ -1,4 +1,4 @@
-This notebook implements the full assignment pipeline end to end:
+This notebook implements the full project pipeline end to end:
 
 Data Acquisition — download an object-detection dataset (bounding boxes, multiple classes) in YOLO format from Roboflow Universe.
 Model Training — fine-tune a pretrained YOLOv8 model on the custom dataset.
